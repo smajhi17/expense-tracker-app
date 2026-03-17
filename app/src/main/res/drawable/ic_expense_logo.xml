@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Blue circle background -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M24,4 C13,4 4,13 4,24 C4,35 13,44 24,44 C35,44 44,35 44,24 C44,13 35,4 24,4Z"/>
+
+    <!-- Clock hands -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,14 L24,24 L31,29"/>
+
+    <!-- Green check circle -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M36,8 C32,8 29,11 29,15 C29,19 32,22 36,22 C40,22 43,19 43,15 C43,11 40,8 36,8Z"/>
+
+    <!-- Check mark -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M33,15 L35,17 L39,13"/>
+
+</vector>
