@@ -81,4 +81,8 @@ public class IncomeAdapter extends
             tvAmount = v.findViewById(R.id.tvAmount);
         }
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 49d51c50316b1dd7a737895592367413496df059
