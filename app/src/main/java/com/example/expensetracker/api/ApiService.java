@@ -49,7 +49,3 @@ public interface ApiService {
     @GET("users/{userId}/income/total")
     Call<Double> getTotalIncome(@Path("userId") long userId);
 }
-<<<<<<< HEAD
-=======
-
->>>>>>> 49d51c50316b1dd7a737895592367413496df059
